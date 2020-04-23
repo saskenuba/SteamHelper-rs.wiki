@@ -4,6 +4,7 @@
 
 ## Core Modules
 
-* **[SteamAuth]
-* **[SteamAPI]
-* **[SteamLanguageGen]
+* **SteamAuth**
+* **SteamAPI**
+* **SteamLanguageGen**
+* **SteamIDParser**
